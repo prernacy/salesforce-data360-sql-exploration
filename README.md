@@ -13,29 +13,32 @@ Hands-on SQL queries, practice notes, and Salesforce DX project files completed 
 ## Project Structure
 
 text
-data-360-sql-queries/
+data-360-sql-queries/```
+
 ├── force-app/main/default/   # Retrieved Salesforce org metadata
+
 ├── manifest/package.xml      # Metadata manifest for Salesforce CLI retrieval
+
 ├── sql-queries/              # Practice SQL scripts and module notes
+
 └── sfdx-project.json         # Salesforce DX project configuration
 
 
 ## Setup & Usage
 
 1. *Clone the repository:*
-   bash
-   git clone [https://github.com/](https://github.com/)<your-username>/data-360-sql-queries.git
-   cd data-360-sql-queries
-   
+   ```bash
+   git clone  https://github.com/prernacy/salesforce-data360-sql-exploration.git
+   ```
 2. *Authorize your Salesforce org in VS Code:*
    Run SFDX: Authorize an Org from the Command Palette (Ctrl+Shift+P) or run:
-   bash
+   ```bash
    sf org login web
-   
+   ```
 3. *Retrieve metadata (optional):*
-   bash
+   ```bash
    sf project retrieve start --manifest manifest/package.xml
-   
+   ```
 
 ## Tech Stack
 
