@@ -12,7 +12,7 @@ Hands-on SQL queries, practice notes, and Salesforce DX project files completed 
 
 ## Project Structure
 
-text
+```text
 data-360-sql-queries/```
 
 ├── force-app/main/default/   # Retrieved Salesforce org metadata
